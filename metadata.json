@@ -1,0 +1,6 @@
+{
+  "name": "RTFRS",
+  "description": "Real-Time Face Recognition System (AI Attendance Project)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
